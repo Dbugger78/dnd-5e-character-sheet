@@ -2,7 +2,7 @@
 
 A character sheet for Dungeons & Dragons 5th Edition (2014 rules) built in Google Sheets. You pick your race, class, background, stats and gear from dropdowns on one tab, and the sheet works out the numbers (modifiers, proficiency, AC, HP, attacks, spell save DC, spell slots and so on). It then lays everything out on a character sheet you can print.
 
-**Latest version: v14.** Older versions are kept under [Releases](../../releases) for anyone who wants them.
+**Latest version: v14.** Older versions are kept in the [`versions`](versions) folder for anyone who wants them.
 
 ---
 
@@ -18,7 +18,7 @@ A character sheet for Dungeons & Dragons 5th Edition (2014 rules) built in Googl
 
 ### Option 2: Download from GitHub
 
-1. Go to [Releases](../../releases/latest) and download `DnD-5e-Character-Sheet-v14.xlsx`.
+1. Download [`DnD-5e-Character-Sheet-v14.xlsx`](versions/DnD-5e-Character-Sheet-v14.xlsx) (click **Download raw file** on that page).
 2. In Google Drive, click **New → File upload** and pick the file.
 3. Open it with Google Sheets, then use **File → Save as Google Sheets**.
 
@@ -84,7 +84,7 @@ The sheet does the maths, but the choices are yours. It won't pick spells, feats
 | v2 | Features and spells pages on the character sheet |
 | v1 | First version |
 
-Each version is a separate release with its own download.
+Every version is in [`versions`](versions) as an .xlsx file. Upload it to Google Drive the same way as above.
 
 ---
 
