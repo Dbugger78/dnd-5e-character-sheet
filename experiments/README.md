@@ -8,4 +8,8 @@ Work in progress. Not part of a release yet.
 - **Level Up B (Step by step):** a numbered list of everything to do this level, including each new feature, worked through top to bottom.
 - **Level Up C (Class roadmap):** a table of levels 1–20 for your class with features, choices (subclass, ASI, spells) and resources at each level. Levels you already have are greyed out and the next one is green.
 
-All three use the same class picker and none of them change your character.
+- **Level Up D (Checklist):** exactly what to do this level, each with a tick box. Unticked steps show what you'd miss out on (e.g. "You miss +2 to a stat"), and the top shows how many are done and what's left.
+
+In the .xlsx download the Done column is a TRUE/FALSE dropdown. In Google Sheets select D9:D30 on that tab and use Insert → Tick box to turn them into tick boxes.
+
+All four use the same class picker and none of them change your character.
