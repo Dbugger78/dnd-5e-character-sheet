@@ -2,7 +2,7 @@
 
 A character sheet for Dungeons & Dragons 5th Edition (2014 rules) built in Google Sheets. You pick your race, class, background, stats and gear from dropdowns on one tab, and the sheet works out the numbers (modifiers, proficiency, AC, HP, attacks, spell save DC, spell slots and so on). It then lays everything out on a character sheet you can print.
 
-**Latest version: v14.** Older versions are kept in the [`versions`](versions) folder for anyone who wants them.
+**Latest version: v15.** Older versions are kept in the [`versions`](versions) folder for anyone who wants them.
 
 ---
 
@@ -12,13 +12,13 @@ A character sheet for Dungeons & Dragons 5th Edition (2014 rules) built in Googl
 
 ### Option 1: Google Drive (easiest)
 
-1. Open the v14 copy link: **[Make a copy of v14](https://docs.google.com/spreadsheets/d/1N4F-qx3It3CBle9BKg1ixK2NU0iOWsa-94oNKYGeOu8/copy)**
+1. Open the v15 copy link: **[Make a copy of v15](https://docs.google.com/spreadsheets/d/1I_E9af-qajppjWIs33wIJ-ufcUM5ys_Yr0gEgf6Q500/copy)**
 2. Click **Make a copy**. A copy is saved to your own Google Drive.
 3. Rename it to your character's name and start filling it in.
 
 ### Option 2: Download from GitHub
 
-1. Download [`DnD-5e-Character-Sheet-v14.xlsx`](versions/DnD-5e-Character-Sheet-v14.xlsx) (click **Download raw file** on that page).
+1. Download [`DnD-5e-Character-Sheet-v15.xlsx`](versions/DnD-5e-Character-Sheet-v15.xlsx) (click **Download raw file** on that page).
 2. In Google Drive, click **New → File upload** and pick the file.
 3. Open it with Google Sheets, then use **File → Save as Google Sheets**.
 
@@ -48,6 +48,8 @@ The other tabs hold data (races, classes, spells, items and so on) and the calcu
 
 **Levelling up:** change your level on Create, then use the **Level Up** tab to see what's new (HP, features, spells, ASIs) and what you still need to choose.
 
+**Optional rules (section 12 of Create):** if your DM allows it, type your rolled HP for each level (CON is added for you), move your racial bonuses Tasha's-style, or swap your background and race skills. Leave them blank for the normal rules.
+
 The sheet does the maths, but the choices are yours. It won't pick spells, feats or subclasses for you. Your DM's rulings always win over the sheet.
 
 ---
@@ -62,6 +64,8 @@ The sheet does the maths, but the choices are yours. It won't pick spells, feats
 - Magic items with attunement tracking and automatic bonuses (AC, saves, spell attack, ability score items)
 - Wild Shape helper for Druids, with CR, swim and fly limits by level
 - A Level Up helper
+- Optional rules: rolled HP per level, Tasha's racial bonus swap, custom background and race skills
+- Items & Loot and Notes boxes on the printed sheet
 
 ---
 
@@ -69,6 +73,7 @@ The sheet does the maths, but the choices are yours. It won't pick spells, feats
 
 | Version | Main change |
 |---|---|
+| v15 | Optional rules (rolled HP, Tasha's bonuses, skill swaps), Items & Loot and Notes on the printed sheet |
 | v14 | Magic items, more races, Wild Shape, Level Up tab |
 | v13 | Printable spell slots, cross-class spell access, fixes |
 | v12 | More races |
