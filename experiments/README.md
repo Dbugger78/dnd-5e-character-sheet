@@ -13,3 +13,11 @@ Work in progress. Not part of a release yet.
 In the .xlsx download the Done column is a TRUE/FALSE dropdown. In Google Sheets select D9:D30 on that tab and use Insert → Tick box to turn them into tick boxes.
 
 All four use the same class picker and none of them change your character.
+
+## Automatic checklist (newest)
+
+`Level-Up-auto-checklist-v15.xlsx` has a single Level Up tab that ticks itself:
+
+- **Your classes:** tracks every class you have (up to 3) with level, subclass, hit die, spellcasting and warnings such as a missing subclass or failing a multiclass requirement.
+- **Level BEFORE boxes:** if you levelled several times at once, type what each class was before and it lists every level in between. Leave them blank to check every level you have.
+- **Checklist:** every choice for each level (HP, subclass, ASI/feat, fighting style, expertise, cantrips, spells, new spell levels, prepared spells, invocations / metamagic / infusions, Pact Boon, multiclass skill and requirements) is ticked automatically from what's filled in on the Create tab. Anything missing is marked ⚠ with what you're missing out on, and the top line lists everything still to do.
